@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AttendanceApp">
+
+        <!-- Screen 1: the list of students. This is the screen that opens first. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Screen 2: marking attendance for one date. -->
+        <activity
+            android:name=".MarkAttendanceActivity"
+            android:exported="false"
+            android:label="@string/title_mark_attendance" />
+
+        <!-- Screen 3: the saved attendance history. -->
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:label="@string/title_history" />
+
+    </application>
+
+</manifest>

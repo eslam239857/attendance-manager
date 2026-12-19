@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance Manager</string>
+
+    <string name="title_student_list">Students</string>
+    <string name="title_mark_attendance">Mark Attendance</string>
+    <string name="title_history">Attendance History</string>
+
+    <string name="summary_empty">No attendance saved yet. Press \"Take Attendance\" to start.</string>
+    <string name="summary_loaded">%1$d students registered - %2$d attendance entries saved - last date: %3$s</string>
+    <string name="summary_loaded_no_date">%1$d students registered - no attendance saved yet.</string>
+
+    <string name="button_take_attendance">Take Attendance</string>
+    <string name="button_history">Attendance History</string>
+    <string name="button_save_attendance">Save Attendance</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_clear_history">Clear History</string>
+
+    <string name="present">Present</string>
+
+    <string name="label_date">Date (dd/MM/yyyy)</string>
+    <string name="hint_date">e.g. 19/12/2026</string>
+    <string name="help_mark_screen">Tick the box next to every student who attended, then press Save.</string>
+    <string name="error_date">Please write the date as dd/MM/yyyy, for example 19/12/2026.</string>
+
+    <string name="dialog_save_title">Save attendance?</string>
+    <string name="dialog_save_message">Date: %1$s\nPresent: %2$d\nAbsent: %3$d\n\nDo you want to save this attendance?</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="ok">OK</string>
+
+    <string name="toast_attendance_saved">Attendance saved for %1$s. Present: %2$d, absent: %3$d.</string>
+    <string name="toast_cleared_history">History cleared.</string>
+
+    <string name="history_header">%1$d registered students - %2$d saved dates</string>
+    <string name="history_empty">No attendance has been saved yet. Go back and press \"Take Attendance\".</string>
+    <string name="history_row_counts">Present: %1$d   Absent: %2$d</string>
+    <string name="dialog_present_label">Present:</string>
+    <string name="dialog_absent_label">Absent:</string>
+
+    <string name="dialog_clear_title">Clear all history?</string>
+    <string name="dialog_clear_message">This deletes every saved attendance entry in this session. It cannot be undone.</string>
+
+    <string name="student_details_title">Student details</string>
+    <string name="student_details_message">Name: %1$s\nNumber: %2$s\nGroup: %3$s\n\nAttendance saved for this student: %4$d present out of %5$d entries.</string>
+</resources>
